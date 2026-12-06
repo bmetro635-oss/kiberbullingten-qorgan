@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Қорған: Кибербуллингтен қорғану ақпараттық сабағы</title>
+  <meta name="description" content="Интернеттегі қысымды дер кезінде танып, өзіңді және өзгелерді қорғауға үйрететін интерактивті ақпараттық сабақ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Негізгі мазмұнға өту</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-wordmark" href="#hero">Қорған</a>
+
+      <nav class="site-nav" aria-label="Сабақ бөлімдері">
+        <a href="#turleri">Түрлері</a>
+        <a href="#scenarios">Сценарийлер</a>
+        <a href="#qorganu">Қорғану</a>
+        <a href="#quiz">Викторина</a>
+        <a href="#komek">Көмек</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="teacher-trigger" id="open-teacher-drawer" aria-haspopup="dialog" aria-controls="teacher-drawer">
+          Мұғалімге
+        </button>
+        <button type="button" class="mobile-menu-trigger" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Мәзірді ашу">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#turleri">Түрлері</a>
+        <a href="#scenarios">Сценарийлер</a>
+        <a href="#qorganu">Қорғану</a>
+        <a href="#quiz">Викторина</a>
+        <a href="#komek">Көмек</a>
+        <button type="button" class="mobile-teacher-link" id="mobile-open-teacher">Мұғалімге арналған жоспар</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <svg class="hero-backdrop-img" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="cobaltGlow" cx="78%" cy="28%" r="55%">
+              <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.45"/>
+              <stop offset="55%" stop-color="#1E40AF" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#0D1B2A" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="tealGlow" cx="20%" cy="82%" r="48%">
+              <stop offset="0%" stop-color="#0F766E" stop-opacity="0.28"/>
+              <stop offset="100%" stop-color="#0D1B2A" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="1440" height="900" fill="#0D1B2A"/>
+          <rect width="1440" height="900" fill="url(#cobaltGlow)"/>
+          <rect width="1440" height="900" fill="url(#tealGlow)"/>
+          <circle cx="1140" cy="240" r="460" fill="none" stroke="#1D4ED8" stroke-opacity="0.28" stroke-width="1.5"/>
+          <circle cx="1140" cy="240" r="360" fill="none" stroke="#93C5FD" stroke-opacity="0.16" stroke-width="1"/>
+          <circle cx="1140" cy="240" r="260" fill="none" stroke="#1D4ED8" stroke-opacity="0.34" stroke-width="2"/>
+          <path d="M-80 760 C 320 560, 760 540, 1520 710" fill="none" stroke="#93C5FD" stroke-opacity="0.14" stroke-width="1.5"/>
+          <path d="M-80 820 C 360 640, 820 620, 1520 780" fill="none" stroke="#1D4ED8" stroke-opacity="0.26" stroke-width="2"/>
+        </svg>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Кибербуллингтен қорған</h1>
+          <p class="hero-lead">Интернеттегі қысымды дер кезінде танып, өзіңді және өзгелерді қорғауға үйрететін интерактивті ақпараттық сабақ.</p>
+          <a href="#turleri" class="btn-primary">Сабақты бастау</a>
+        </div>
+
+        <div class="hero-stage" aria-labelledby="hero-stage-title">
+          <div class="hero-stage-head">
+            <h2 class="stage-heading" id="hero-stage-title">Әзіл ме, әлде кибербуллинг пе?</h2>
+            <div class="segmented-tabs" role="tablist" aria-label="Хабарлама мысалдары">
+              <button type="button" role="tab" aria-selected="true" aria-controls="hero-panel" id="hero-tab-0" data-hero-tab="0" class="segmented-tab is-active">Достық әзіл</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="hero-panel" id="hero-tab-1" data-hero-tab="1" class="segmented-tab">Қайталанатын мазақ</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="hero-panel" id="hero-tab-2" data-hero-tab="2" class="segmented-tab">Фотомен қорқыту</button>
+            </div>
+          </div>
+
+          <div class="hero-stage-body" id="hero-panel" role="tabpanel" aria-labelledby="hero-tab-0">
+            <div class="sample-message-box">
+              <div class="sample-message-meta">
+                <span class="sample-sender" id="hero-sender">Аружан, сынып чаты</span>
+                <span class="sample-time" id="hero-time">14:15</span>
+              </div>
+              <p class="sample-text" id="hero-message">«Ертеңгі презентацияңда даусың сәл қобалжыды, бірақ слайдтарың бәрінен мықты шықты. Келесі жолы бірге дайындалайық!»</p>
+            </div>
+            <div class="sample-verdict is-safe" id="hero-verdict-box" aria-live="polite">
+              <strong class="verdict-title" id="hero-verdict-title">Бұл достық қолдау, кибербуллинг емес</strong>
+              <p class="verdict-desc" id="hero-verdict-desc">Адамның қадір-қасиетін түсірмейді, қайталанатын қысым жоқ және көмектесу ниеті байқалады.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Types -->
+    <section class="section section-light" id="turleri">
+      <div class="container">
+        <div class="section-header">
+          <h2>Кибербуллинг түрлері</h2>
+          <p class="section-intro">Цифрлық қысым әртүрлі формада көрінеді. Әр түрін танып білу дұрыс әрекет етуге көмектеседі.</p>
+        </div>
+
+        <div class="types-tablist" role="tablist" aria-label="Кибербуллинг түрлері">
+          <button type="button" role="tab" aria-selected="true" class="type-tab is-active" data-type-index="0">Қорлау және мазақтау</button>
+          <button type="button" role="tab" aria-selected="false" class="type-tab" data-type-index="1">Жеке деректі жариялау</button>
+          <button type="button" role="tab" aria-selected="false" class="type-tab" data-type-index="2">Жалған парақша</button>
+          <button type="button" role="tab" aria-selected="false" class="type-tab" data-type-index="3">Шеттету және бойкот</button>
+          <button type="button" role="tab" aria-selected="false" class="type-tab" data-type-index="4">Үздіксіз аңду</button>
+          <button type="button" role="tab" aria-selected="false" class="type-tab" data-type-index="5">Скриншотпен бопсалау</button>
+        </div>
+
+        <div class="type-stage" id="type-panel" role="tabpanel" aria-live="polite">
+          <div class="type-preview">
+            <div class="chat-mockup">
+              <div class="chat-mockup-bar">
+                <span class="chat-platform" id="type-platform">Сынып тобы</span>
+                <span class="chat-timestamp" id="type-time">16:40</span>
+              </div>
+              <div class="chat-bubble-wrap">
+                <p class="chat-author" id="type-author">@anon_user77</p>
+                <p class="chat-bubble" id="type-quote">«Сенің суретіңе қарауға болмайды, топтан өзің шығып кетсейші, бәрі сенен шаршады.»</p>
+              </div>
+            </div>
+            <div class="type-action-note">
+              <h3>Бірден не істеу керек?</h3>
+              <p id="type-immediate">Ашумен жауап жазбай, хабарламаны скриншотқа түсіріп ал. Қолданушыны бұғаттап, чат әкімшісіне немесе сенімді ересекке хабарла.</p>
+            </div>
+          </div>
+
+          <div class="type-details">
+            <h3 class="type-detail-title" id="type-title">Қорлау және мазақтау</h3>
+            <p class="type-definition" id="type-definition">Жеке чаттарда, пікірлерде немесе топтық арналарда адамның сырт келбетін, сөйлеуін, отбасын не қабілетін жүйелі түрде кемсіту.</p>
+            <h3 class="type-signs-heading">Негізгі белгілері</h3>
+            <ul class="plain-list" id="type-signs">
+              <li>Балағат, кекесін немесе қорлайтын эмодзилер қайталанып жіберіледі.</li>
+              <li>Тұтас топ алдында ұялтатын пікірлер мен мемдер таратылады.</li>
+              <li>«Тек әзіл ғой» деген сылтаумен жүйелі қысым жалғасады.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Scenarios -->
+    <section class="section section-tinted" id="scenarios">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <h2>Сен не істер едің?</h2>
+            <p class="section-intro">Күнделікті өмірде кездесетін бес жағдайды талдап, қауіпсіз шешімді таңдап көр.</p>
+          </div>
+          <div class="progress-readout" aria-live="polite">
+            <span id="scenario-counter">1 / 5</span>
+            <span class="readout-divider" aria-hidden="true">/</span>
+            <span id="scenario-score-readout">Дұрыс шешім: 0</span>
+          </div>
+        </div>
+
+        <div class="scenario-workbench" id="scenario-workbench">
+          <div class="scenario-prompt-col">
+            <h3 class="scenario-title" id="scenario-title">Сынып чатындағы мазақтау</h3>
+            <p class="scenario-text" id="scenario-text">Сынып чатында екі оқушы сенің фотоңды өңдеп, күлкілі мем жасап таратты. Басқалары күлкі эмодзиін басып жатыр.</p>
+            <p class="scenario-question">Дәл осы сәтте қандай әрекет ең дұрыс болады?</p>
+          </div>
+
+          <div class="scenario-choices-col">
+            <fieldset class="choice-fieldset">
+              <legend class="sr-only">Шешім нұсқалары</legend>
+              <div class="choice-list" id="scenario-options"></div>
+            </fieldset>
+
+            <div class="feedback-banner" id="scenario-feedback" hidden aria-live="polite">
+              <strong id="scenario-feedback-heading"></strong>
+              <p id="scenario-feedback-text"></p>
+            </div>
+
+            <div class="scenario-controls">
+              <button type="button" class="btn-primary" id="scenario-next" disabled>Келесі жағдай</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="scenario-summary" id="scenario-summary" hidden aria-live="polite">
+          <h3 class="summary-title" id="scenario-summary-title">Талдау аяқталды</h3>
+          <p class="summary-text" id="scenario-summary-text"></p>
+          <button type="button" class="btn-primary" id="scenario-restart">Қайтадан өту</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 5 Steps & Safety Checklist -->
+    <section class="section section-light" id="qorganu">
+      <div class="container">
+        <div class="section-header">
+          <h2>Қорғанудың 5 қадамы</h2>
+          <p class="section-intro">Егер өзіңе немесе досыңа интернетте қысым жасалса, осы реттілікті сақта.</p>
+        </div>
+
+        <div class="protection-grid">
+          <ol class="steps-list">
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div class="step-content">
+                <h3>Жауап қайтарма</h3>
+                <p>Агрессор дәл сенің ашуыңды немесе ақталғаныңды күтеді. Ұрысқа араласпай, диалогты тоқтат.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div class="step-content">
+                <h3>Дәлел сақта</h3>
+                <p>Чатты өшірмей тұрып скриншот түсір. Күні, уақыты және аккаунт атауы анық көрінуі тиіс.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div class="step-content">
+                <h3>Бұғатта және шағымдан</h3>
+                <p>Әлеуметтік желідегі «Бұғаттау» және «Шағымдану» батырмасын қолданып, мазмұнды өшірт.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">4</span>
+              <div class="step-content">
+                <h3>Сенімді ересекке айт</h3>
+                <p>Ата-анаңа, сынып жетекшісіне немесе мектеп психологына жасырмай көрсет. Жалғыз шешуге міндетті емессің.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">5</span>
+              <div class="step-content">
+                <h3>Жеке деректі жап</h3>
+                <p>Парақшаңды жеке күйге ауыстыр, екі факторлы қорғанысты қос және бөгде адамдардан келген хабарламаларды шекте.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="protection-aside">
+            <figure class="shield-figure">
+              <img src="./assets/shield-editorial.jpg" alt="Қауіпсіз цифрлық ортада ноутбукпен жұмыс істеп отырған оқушы иллюстрациясы" class="shield-img" id="shield-img">
+            </figure>
+
+            <div class="evidence-box">
+              <h3>Скриншотта не көрінуі керек?</h3>
+              <ul class="plain-list">
+                <li>Хабарлама немесе пікір жіберілген нақты күні мен уақыты</li>
+                <li>Жіберушінің аккаунт атауы немесе телефон нөмірі</li>
+                <li>Қорлайтын не қорқытатын мәтіннің толық мазмұны</li>
+                <li>Жарияланған парақшаның сілтемесі немесе топ атауы</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="safety-audit">
+          <div class="safety-audit-head">
+            <div>
+              <h3>Жеке қауіпсіздік тексерісі</h3>
+              <p class="audit-subtitle">Өз аккаунттарыңда орындалған тармақтарды белгіле.</p>
+            </div>
+            <div class="audit-meter-wrap">
+              <span class="audit-score" id="audit-score">0%</span>
+              <div class="audit-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="audit-bar">
+                <div class="audit-bar-fill" id="audit-bar-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="audit-grid">
+            <label class="check-row">
+              <input type="checkbox" class="audit-checkbox">
+              <span>Әлеуметтік желідегі парақшам тек достарға ашық</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" class="audit-checkbox">
+              <span>Барлық негізгі аккаунтта екі факторлы қорғаныс қосулы</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" class="audit-checkbox">
+              <span>Үй мекенжайым, мектеп кестем мен нөмірім жарияланбаған</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" class="audit-checkbox">
+              <span>Әр сервиске бөлек, күрделі құпиясөз қолданамын</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" class="audit-checkbox">
+              <span>Бейтаныс адамдардың топтарға қосуына шектеу қойылған</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" class="audit-checkbox">
+              <span>Қысым болса, ересектерге немесе 111 желісіне хабарлауды білемін</span>
+            </label>
+          </div>
+
+          <p class="audit-feedback" id="audit-feedback" aria-live="polite">Белгіленген тармақтар санына қарай аккаунт қорғанысының деңгейі осында көрсетіледі.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Quiz -->
+    <section class="section section-tinted" id="quiz">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <h2>Сабақты бекіту викторинасы</h2>
+            <p class="section-intro">Жеті сұраққа жауап беріп, цифрлық қауіпсіздік ережелерін қаншалықты меңгергеніңді тексер.</p>
+          </div>
+          <div class="progress-readout" aria-live="polite">
+            <span id="quiz-progress">1 / 7</span>
+            <span class="readout-divider" aria-hidden="true">/</span>
+            <span id="quiz-score-readout">Ұпай: 0</span>
+          </div>
+        </div>
+
+        <div class="quiz-box" id="quiz-box">
+          <h3 class="quiz-question" id="quiz-question"></h3>
+          <fieldset class="choice-fieldset">
+            <legend class="sr-only">Викторина жауаптары</legend>
+            <div class="choice-list" id="quiz-options"></div>
+          </fieldset>
+
+          <div class="feedback-banner" id="quiz-feedback" hidden aria-live="polite">
+            <strong id="quiz-feedback-heading"></strong>
+            <p id="quiz-feedback-text"></p>
+          </div>
+
+          <div class="quiz-controls">
+            <button type="button" class="btn-primary" id="quiz-next" disabled>Келесі сұрақ</button>
+          </div>
+        </div>
+
+        <div class="quiz-result" id="quiz-result" hidden aria-live="polite">
+          <h3 class="summary-title" id="quiz-result-title"></h3>
+          <p class="summary-text" id="quiz-result-text"></p>
+          <button type="button" class="btn-primary" id="quiz-restart">Викторинаны қайта бастау</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4B: Digital Pledge -->
+    <section class="section section-light" id="sert">
+      <div class="container">
+        <div class="section-header">
+          <h2>Цифрлық мәдениет серті</h2>
+          <p class="section-intro">Өз есімің мен сыныбыңды жазып, қауіпсіз әрі сыйластыққа негізделген интернет ортасын қолдайтыныңды раста.</p>
+        </div>
+
+        <div class="pledge-layout">
+          <form class="pledge-form" id="pledge-form">
+            <div class="field-group">
+              <label for="pledge-name">Аты-жөнің және сыныбың</label>
+              <input type="text" id="pledge-name" name="pledgeName" placeholder="Мысалы: Айдана Нұрланқызы, 7 «А» сынып" maxlength="60">
+            </div>
+
+            <div class="pledge-checks">
+              <label class="check-row">
+                <input type="checkbox" class="pledge-checkbox" checked>
+                <span>Интернетте ешкімді қорламаймын және мазақтайтын мем таратпаймын</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="pledge-checkbox" checked>
+                <span>Біреудің фотосын не жеке хатын рұқсатсыз жарияламаймын</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="pledge-checkbox" checked>
+                <span>Қысым көрген досыма үнсіз қарап отырмай, қолдау көрсетемін</span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" class="pledge-checkbox" checked>
+                <span>Қауіп төнген жағдайда сенімді ересекке дереу хабарлаймын</span>
+              </label>
+            </div>
+          </form>
+
+          <div class="pledge-preview" id="pledge-preview">
+            <h3 class="pledge-card-title">Цифрлық мәдениет серті</h3>
+            <p class="pledge-signer" id="pledge-signer-preview">Қатысушы: 7 «А» сынып оқушысы</p>
+            <ul class="plain-list" id="pledge-list-preview">
+              <li>Интернетте ешкімді қорламаймын және мазақтайтын мем таратпаймын</li>
+              <li>Біреудің фотосын не жеке хатын рұқсатсыз жарияламаймын</li>
+              <li>Қысым көрген досыма үнсіз қарап отырмай, қолдау көрсетемін</li>
+              <li>Қауіп төнген жағдайда сенімді ересекке дереу хабарлаймын</li>
+            </ul>
+            <p class="pledge-date" id="pledge-date-preview"></p>
+            <button type="button" class="btn-primary no-print" id="print-pledge">Басып шығару</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Emergency Help -->
+    <section class="section section-marine" id="komek">
+      <div class="container">
+        <div class="section-header">
+          <h2>Қазақстандағы жедел көмек желілері</h2>
+          <p class="section-intro">Көмек сұрау әлсіздік емес. Бұл нөмірлер тәулік бойы жұмыс істейді және қоңырау шалу тегін әрі құпия сақталады.</p>
+        </div>
+
+        <div class="helplines-grid">
+          <article class="helpline-item">
+            <a href="tel:111" class="helpline-number">111</a>
+            <h3>Бірыңғай мемлекеттік байланыс орталығы</h3>
+            <p>Отбасы, әйелдер және балалардың құқықтарын қорғау жөніндегі тәулік бойы жұмыс істейтін тегін, құпия желі.</p>
+          </article>
+
+          <article class="helpline-item">
+            <a href="tel:150" class="helpline-number">150</a>
+            <h3>Ұлттық сенім телефоны</h3>
+            <p>Балалар мен жастарға арналған психологиялық және құқықтық қолдау желісі. Тәулік бойы және тегін.</p>
+          </article>
+
+          <article class="helpline-item">
+            <a href="tel:102" class="helpline-number">102</a>
+            <h3>Полиция жедел қызметі</h3>
+            <p>Бопсалау, қорқыту, ақша талап ету немесе жеке өмірге нақты қауіп төнген жағдайда дереу хабарласу нөмірі.</p>
+          </article>
+        </div>
+
+        <div class="starters-block">
+          <div class="starters-head">
+            <h3>Әңгімені қалай бастауға болады?</h3>
+            <p class="starters-sub">Ата-анаңа, мұғалімге немесе мектеп психологына не айтарыңды білмесең, дайын сөйлемдерді көшіріп қолдан.</p>
+          </div>
+
+          <div class="starters-list">
+            <div class="starter-row">
+              <div class="starter-copy">
+                <p class="starter-target">Ата-анаға айту</p>
+                <p class="starter-phrase" id="phrase-0">«Маған интернетте жағымсыз хабарламалар келіп жүр. Скриншоттарын сақтап қойдым, бірге қарап шешуге көмектесіңізші.»</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="phrase-0">Көшіру</button>
+            </div>
+
+            <div class="starter-row">
+              <div class="starter-copy">
+                <p class="starter-target">Сынып жетекшісіне айту</p>
+                <p class="starter-phrase" id="phrase-1">«Біздің чатта бір оқушыға қысым жасалып жатыр. Тоқтату үшін сіздің көмегіңіз керек.»</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="phrase-1">Көшіру</button>
+            </div>
+
+            <div class="starter-row">
+              <div class="starter-copy">
+                <p class="starter-target">Мектеп психологына айту</p>
+                <p class="starter-phrase" id="phrase-2">«Онлайндағы жағдай маған қатты әсер етіп жүр. Осы туралы жеке сөйлесе аламыз ба?»</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy-target="phrase-2">Көшіру</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Қорған</p>
+      <p class="footer-note">Мектептерге арналған «Кибербуллингтен қорған» ақпараттық сабақ ресурсы.</p>
+    </div>
+  </footer>
+
+  <!-- Teacher Guide Modal / Drawer -->
+  <div class="drawer-backdrop" id="teacher-backdrop" hidden></div>
+  <aside class="teacher-drawer" id="teacher-drawer" role="dialog" aria-modal="true" aria-labelledby="teacher-drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="teacher-drawer-title">Мұғалімге арналған 45 минуттық сабақ жоспары</h2>
+      <button type="button" class="drawer-close" id="close-teacher-drawer" aria-label="Терезені жабу">Жабу</button>
+    </div>
+
+    <div class="drawer-body">
+      <section class="drawer-section">
+        <h3>Сабақ таймері</h3>
+        <div class="timer-panel">
+          <div class="timer-display" id="timer-display">45:00</div>
+          <div class="timer-presets" role="group" aria-label="Таймер уақытын таңдау">
+            <button type="button" class="preset-btn" data-minutes="5">5 мин</button>
+            <button type="button" class="preset-btn" data-minutes="10">10 мин</button>
+            <button type="button" class="preset-btn" data-minutes="12">12 мин</button>
+            <button type="button" class="preset-btn is-active" data-minutes="45">45 мин</button>
+          </div>
+          <div class="timer-actions">
+            <button type="button" class="btn-primary" id="timer-toggle">Бастау</button>
+            <button type="button" class="btn-text" id="timer-reset">Қалпына келтіру</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="drawer-section">
+        <h3>Сабақ мақсаты мен күтілетін нәтиже</h3>
+        <p><strong>Мақсаты:</strong> Оқушыларға кибербуллингтің негізгі түрлерін ажыратуды, дәлел сақтауды және қиын сәтте көмек сұрау алгоритмдерін үйрету.</p>
+        <p><strong>Күтілетін нәтиже:</strong> Оқушы желідегі қысымды достық әзілден ажырата алады, аккаунтын қорғайды және 111, 150 желілеріне жүгіну тәртібін біледі.</p>
+      </section>
+
+      <section class="drawer-section">
+        <h3>45 минуттық кезеңдік бөлініс</h3>
+        <ol class="plan-list">
+          <li><strong>5 мин: Кіріспе және серпіліс.</strong> Бастапқы экрандағы «Әзіл ме, әлде кибербуллинг пе?» үш мысалын сыныппен бірге талдау.</li>
+          <li><strong>10 мин: Негізгі түрлері.</strong> «Кибербуллинг түрлері» бөліміндегі 6 қойындыны кезекпен ашып, күнделікті мысалдарды талқылау.</li>
+          <li><strong>12 мин: Практикалық талдау.</strong> «Сен не істер едің?» бөліміндегі 5 сценарийді топпен дауысқа салып шешу.</li>
+          <li><strong>8 мин: Қорғану ережесі мен аудит.</strong> Қорғанудың 5 қадамын және жеке қауіпсіздік тексерісін орындау.</li>
+          <li><strong>10 мин: Бекіту және қорытынды.</strong> 7 сұрақтық викторинаны өткізу, сертті толтыру және 111, 150, 102 нөмірлерін дәптерге жаздыру.</li>
+        </ol>
+      </section>
+
+      <section class="drawer-section">
+        <h3>Сыныппен талқылау сұрақтары</h3>
+        <ul class="plain-list">
+          <li>Достық әзіл қай сәтте шекарадан асып, қысымға айналады?</li>
+          <li>Мазақтауды көрген куәгердің үнсіз қалуы агрессорға қалай әсер етеді?</li>
+          <li>Неліктен агрессорға ашумен жауап беру жағдайды ушықтырады?</li>
+          <li>Сенімді ересекке айту неге «шағымдану» емес, жауапты шешім саналады?</li>
+        </ul>
+      </section>
+    </div>
+  </aside>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
