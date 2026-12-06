@@ -7,7 +7,7 @@
   <meta name="description" content="Интернеттегі қысымды дер кезінде танып, өзіңді және өзгелерді қорғауға үйрететін интерактивті ақпараттық сабақ.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -52,27 +52,7 @@
     <!-- Hero -->
     <section class="hero" id="hero">
       <div class="hero-media" aria-hidden="true">
-        <svg class="hero-backdrop-img" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <radialGradient id="cobaltGlow" cx="78%" cy="28%" r="55%">
-              <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.45"/>
-              <stop offset="55%" stop-color="#1E40AF" stop-opacity="0.14"/>
-              <stop offset="100%" stop-color="#0D1B2A" stop-opacity="0"/>
-            </radialGradient>
-            <radialGradient id="tealGlow" cx="20%" cy="82%" r="48%">
-              <stop offset="0%" stop-color="#0F766E" stop-opacity="0.28"/>
-              <stop offset="100%" stop-color="#0D1B2A" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
-          <rect width="1440" height="900" fill="#0D1B2A"/>
-          <rect width="1440" height="900" fill="url(#cobaltGlow)"/>
-          <rect width="1440" height="900" fill="url(#tealGlow)"/>
-          <circle cx="1140" cy="240" r="460" fill="none" stroke="#1D4ED8" stroke-opacity="0.28" stroke-width="1.5"/>
-          <circle cx="1140" cy="240" r="360" fill="none" stroke="#93C5FD" stroke-opacity="0.16" stroke-width="1"/>
-          <circle cx="1140" cy="240" r="260" fill="none" stroke="#1D4ED8" stroke-opacity="0.34" stroke-width="2"/>
-          <path d="M-80 760 C 320 560, 760 540, 1520 710" fill="none" stroke="#93C5FD" stroke-opacity="0.14" stroke-width="1.5"/>
-          <path d="M-80 820 C 360 640, 820 620, 1520 780" fill="none" stroke="#1D4ED8" stroke-opacity="0.26" stroke-width="2"/>
-        </svg>
+        <img src="./assets/hero-bg.jpg" alt="" class="hero-backdrop-img" id="hero-backdrop-img">
         <div class="hero-scrim"></div>
       </div>
 
@@ -113,9 +93,14 @@
     <!-- Section 1: Types -->
     <section class="section section-light" id="turleri">
       <div class="container">
-        <div class="section-header">
-          <h2>Кибербуллинг түрлері</h2>
-          <p class="section-intro">Цифрлық қысым әртүрлі формада көрінеді. Әр түрін танып білу дұрыс әрекет етуге көмектеседі.</p>
+        <div class="section-visual-header">
+          <div class="section-header">
+            <h2>Кибербуллинг түрлері</h2>
+            <p class="section-intro">Цифрлық қысым әртүрлі формада көрінеді. Әр түрін танып білу дұрыс әрекет етуге көмектеседі.</p>
+          </div>
+          <figure class="section-figure">
+            <img src="./assets/section-types.jpg" alt="Цифрлық хабарламаларды сүзгілейтін жасөспірім иллюстрациясы" loading="lazy">
+          </figure>
         </div>
 
         <div class="types-tablist" role="tablist" aria-label="Кибербуллинг түрлері">
@@ -176,6 +161,9 @@
 
         <div class="scenario-workbench" id="scenario-workbench">
           <div class="scenario-prompt-col">
+            <figure class="section-figure scenario-figure">
+              <img src="./assets/section-scenarios.jpg" alt="Сыныптастарымен телефондағы жағдайды талдап отырған оқушылар иллюстрациясы" loading="lazy">
+            </figure>
             <h3 class="scenario-title" id="scenario-title">Сынып чатындағы мазақтау</h3>
             <p class="scenario-text" id="scenario-text">Сынып чатында екі оқушы сенің фотоңды өңдеп, күлкілі мем жасап таратты. Басқалары күлкі эмодзиін басып жатыр.</p>
             <p class="scenario-question">Дәл осы сәтте қандай әрекет ең дұрыс болады?</p>
@@ -331,27 +319,38 @@
           </div>
         </div>
 
-        <div class="quiz-box" id="quiz-box">
-          <h3 class="quiz-question" id="quiz-question"></h3>
-          <fieldset class="choice-fieldset">
-            <legend class="sr-only">Викторина жауаптары</legend>
-            <div class="choice-list" id="quiz-options"></div>
-          </fieldset>
+        <div class="quiz-layout">
+          <aside class="quiz-aside">
+            <figure class="section-figure">
+              <img src="./assets/section-quiz.svg" alt="Цифрлық сауаттылық деңгейін тексеретін планшет иллюстрациясы" loading="lazy">
+            </figure>
+            <p class="quiz-aside-note">Әр сұраққа жауап берген соң дұрыс шешімнің қысқаша түсіндірмесі бірден ашылады.</p>
+          </aside>
 
-          <div class="feedback-banner" id="quiz-feedback" hidden aria-live="polite">
-            <strong id="quiz-feedback-heading"></strong>
-            <p id="quiz-feedback-text"></p>
+          <div>
+            <div class="quiz-box" id="quiz-box">
+              <h3 class="quiz-question" id="quiz-question"></h3>
+              <fieldset class="choice-fieldset">
+                <legend class="sr-only">Викторина жауаптары</legend>
+                <div class="choice-list" id="quiz-options"></div>
+              </fieldset>
+
+              <div class="feedback-banner" id="quiz-feedback" hidden aria-live="polite">
+                <strong id="quiz-feedback-heading"></strong>
+                <p id="quiz-feedback-text"></p>
+              </div>
+
+              <div class="quiz-controls">
+                <button type="button" class="btn-primary" id="quiz-next" disabled>Келесі сұрақ</button>
+              </div>
+            </div>
+
+            <div class="quiz-result" id="quiz-result" hidden aria-live="polite">
+              <h3 class="summary-title" id="quiz-result-title"></h3>
+              <p class="summary-text" id="quiz-result-text"></p>
+              <button type="button" class="btn-primary" id="quiz-restart">Викторинаны қайта бастау</button>
+            </div>
           </div>
-
-          <div class="quiz-controls">
-            <button type="button" class="btn-primary" id="quiz-next" disabled>Келесі сұрақ</button>
-          </div>
-        </div>
-
-        <div class="quiz-result" id="quiz-result" hidden aria-live="polite">
-          <h3 class="summary-title" id="quiz-result-title"></h3>
-          <p class="summary-text" id="quiz-result-text"></p>
-          <button type="button" class="btn-primary" id="quiz-restart">Викторинаны қайта бастау</button>
         </div>
       </div>
     </section>
@@ -359,9 +358,14 @@
     <!-- Section 4B: Digital Pledge -->
     <section class="section section-light" id="sert">
       <div class="container">
-        <div class="section-header">
-          <h2>Цифрлық мәдениет серті</h2>
-          <p class="section-intro">Өз есімің мен сыныбыңды жазып, қауіпсіз әрі сыйластыққа негізделген интернет ортасын қолдайтыныңды раста.</p>
+        <div class="section-visual-header">
+          <div class="section-header">
+            <h2>Цифрлық мәдениет серті</h2>
+            <p class="section-intro">Өз есімің мен сыныбыңды жазып, қауіпсіз әрі сыйластыққа негізделген интернет ортасын қолдайтыныңды раста.</p>
+          </div>
+          <figure class="section-figure">
+            <img src="./assets/section-pledge.svg" alt="Интернеттегі сыйластық пен қолдауды білдіретін оқушылар тобы" loading="lazy">
+          </figure>
         </div>
 
         <div class="pledge-layout">
@@ -410,9 +414,14 @@
     <!-- Section 5: Emergency Help -->
     <section class="section section-marine" id="komek">
       <div class="container">
-        <div class="section-header">
-          <h2>Қазақстандағы жедел көмек желілері</h2>
-          <p class="section-intro">Көмек сұрау әлсіздік емес. Бұл нөмірлер тәулік бойы жұмыс істейді және қоңырау шалу тегін әрі құпия сақталады.</p>
+        <div class="section-visual-header">
+          <div class="section-header">
+            <h2>Қазақстандағы жедел көмек желілері</h2>
+            <p class="section-intro">Көмек сұрау әлсіздік емес. Бұл нөмірлер тәулік бойы жұмыс істейді және қоңырау шалу тегін әрі құпия сақталады.</p>
+          </div>
+          <figure class="section-figure section-figure-dark">
+            <img src="./assets/section-help.svg" alt="Психолог немесе ересек кеңесшімен сөйлесіп отырған оқушы иллюстрациясы" loading="lazy">
+          </figure>
         </div>
 
         <div class="helplines-grid">

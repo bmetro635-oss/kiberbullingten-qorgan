@@ -21,7 +21,7 @@
   --alert: #BE123C;
   --alert-soft: #FFF1F2;
 
-  --font-display: "Unbounded", system-ui, -apple-system, sans-serif;
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
   --font-body: "Golos Text", system-ui, -apple-system, sans-serif;
 
   /* Strict 3-size body scale below hero */
@@ -310,13 +310,13 @@ input {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.45;
+  opacity: 0.72;
 }
 
 .hero-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(13, 27, 42, 0.72) 0%, rgba(13, 27, 42, 0.86) 65%, rgba(13, 27, 42, 0.96) 100%);
+  background: linear-gradient(105deg, rgba(13, 27, 42, 0.88) 0%, rgba(13, 27, 42, 0.68) 55%, rgba(13, 27, 42, 0.48) 100%);
 }
 
 .hero-inner {
@@ -333,10 +333,10 @@ input {
 
 .hero-copy h1 {
   font-family: var(--font-display);
-  font-size: clamp(1.625rem, 5.2vw, 5rem);
+  font-size: clamp(2.125rem, 5.4vw, 4.75rem);
   font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
   color: #FFFFFF;
   margin-bottom: 20px;
   overflow-wrap: break-word;
@@ -547,6 +547,59 @@ input {
   align-items: flex-end;
   justify-content: space-between;
   gap: 20px;
+}
+
+.section-visual-header {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 36px;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.section-visual-header .section-header {
+  margin-bottom: 0;
+}
+
+.section-figure {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.section-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-figure-dark {
+  background-color: var(--marine-soft);
+  border-color: var(--marine-border);
+}
+
+.scenario-figure {
+  margin-bottom: 8px;
+}
+
+.quiz-layout {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.quiz-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.quiz-aside-note {
+  color: var(--text-muted);
+  font-size: var(--text-body);
 }
 
 .section h2 {
@@ -1352,7 +1405,9 @@ input {
   .type-stage,
   .scenario-workbench,
   .protection-grid,
-  .pledge-layout {
+  .pledge-layout,
+  .section-visual-header,
+  .quiz-layout {
     grid-template-columns: 1fr;
   }
 
@@ -1445,6 +1500,8 @@ input {
   .site-footer,
   .pledge-form,
   .section-header,
+  .section-visual-header,
+  .section-figure,
   .no-print,
   .teacher-drawer,
   .drawer-backdrop {

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#F6F8FB"/>
+  <!-- Outer harmony & trust rings -->
+  <circle cx="400" cy="235" r="185" stroke="#D2DCEB" stroke-width="2"/>
+  <circle cx="400" cy="235" r="154" stroke="#1D4ED8" stroke-opacity="0.24" stroke-width="2"/>
+  <path d="M 225 225 A 175 175 0 0 1 575 225" stroke="#1D4ED8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="235" cy="175" r="54" fill="#0F766E" fill-opacity="0.14"/>
+  <circle cx="570" cy="285" r="58" fill="#1D4ED8" fill-opacity="0.12"/>
+
+  <!-- Left student -->
+  <path d="M255 370 C255 304 282 276 312 276 C342 276 368 304 368 370 Z" fill="#0F766E" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M286 276 L312 296 L338 276" fill="#FFFFFF" stroke="#0D1B2A" stroke-width="2"/>
+  <circle cx="312" cy="230" r="32" fill="#E3B38F" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M279 228 C279 201 302 188 320 192 C338 195 346 210 345 230 C338 214 326 208 310 210 C295 212 286 220 279 228 Z" fill="#0D1B2A"/>
+
+  <!-- Right student -->
+  <path d="M432 370 C432 304 459 276 488 276 C518 276 545 304 545 370 Z" fill="#1D4ED8" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M462 276 L488 296 L514 276" fill="#FFFFFF" stroke="#0D1B2A" stroke-width="2"/>
+  <circle cx="488" cy="230" r="32" fill="#E6B996" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M454 232 C454 200 475 186 496 190 C514 194 524 214 522 252 C518 232 511 215 496 210 C480 205 466 216 454 232 Z" fill="#0D1B2A"/>
+
+  <!-- Center student (slightly forward) -->
+  <path d="M336 370 C336 292 365 262 400 262 C435 262 464 292 464 370 Z" fill="#0D1B2A" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M372 262 L400 288 L428 262" fill="#1D4ED8"/>
+  <circle cx="400" cy="212" r="35" fill="#E7BC9B" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M364 212 C364 182 388 170 412 174 C428 177 438 192 436 212 C425 196 411 191 395 194 C380 197 371 203 364 212 Z" fill="#0D1B2A"/>
+
+  <!-- Pledge shield badge above group -->
+  <path d="M400 94 L434 107 V135 C434 157 419 174 400 182 C381 174 366 157 366 135 V107 L400 94 Z" fill="#FFFFFF" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M388 138 L397 147 L414 128" stroke="#0F766E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <line x1="170" y1="370" x2="630" y2="370" stroke="#0D1B2A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

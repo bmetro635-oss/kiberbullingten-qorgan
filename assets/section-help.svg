@@ -1,0 +1,38 @@
+<svg viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="beaconGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.45"/>
+      <stop offset="65%" stop-color="#0F766E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D1B2A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#13253B"/>
+  <rect width="800" height="450" fill="url(#beaconGlow)"/>
+
+  <!-- Beacon & support arcs -->
+  <circle cx="400" cy="230" r="185" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="400" cy="230" r="145" stroke="#14B8A6" stroke-opacity="0.34" stroke-width="2"/>
+  <path d="M 225 230 A 175 175 0 0 1 575 230" stroke="#3B82F6" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Protective beacon shield at top center -->
+  <path d="M400 84 L436 98 V128 C436 151 420 169 400 177 C380 169 364 151 364 128 V98 L400 84 Z" fill="#1D4ED8" stroke="#93C5FD" stroke-width="2"/>
+  <path d="M389 128 H411 M400 117 V139" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Supportive counselor / mentor (left) -->
+  <path d="M240 366 C240 296 276 266 318 266 C358 266 386 296 386 366 Z" fill="#1D4ED8" stroke="#93C5FD" stroke-width="2"/>
+  <circle cx="313" cy="216" r="34" fill="#E3B38F" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M278 214 C278 182 304 170 328 176 C344 180 350 196 348 216 C338 200 326 196 310 198 C294 200 284 206 278 214 Z" fill="#0D1B2A"/>
+
+  <!-- Student (right) -->
+  <path d="M418 366 C418 302 448 274 486 274 C524 274 552 302 552 366 Z" fill="#0F766E" stroke="#5EEAD4" stroke-width="2"/>
+  <circle cx="485" cy="226" r="31" fill="#E7BC9B" stroke="#0D1B2A" stroke-width="2.5"/>
+  <path d="M453 226 C453 198 475 186 497 190 C515 194 520 212 518 242 C513 224 506 212 492 208 C477 204 464 214 453 226 Z" fill="#0D1B2A"/>
+
+  <!-- Warm communication waves between them -->
+  <rect x="358" y="198" width="84" height="44" rx="14" fill="#16283D" stroke="#93C5FD" stroke-width="2"/>
+  <circle cx="384" cy="220" r="4" fill="#5EEAD4"/>
+  <circle cx="400" cy="220" r="4" fill="#93C5FD"/>
+  <circle cx="416" cy="220" r="4" fill="#5EEAD4"/>
+
+  <line x1="170" y1="366" x2="630" y2="366" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
